@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://samukelo-nkosi.github.io/sitemap.xml
