@@ -59,6 +59,10 @@ html
 
 body {
   background-color: var(--bg-primary);
+  background-image: linear-gradient(rgba(6, 9, 19, 0.78), rgba(6, 9, 19, 0.9)), url("assets/2nd-cover.jpeg");
+  background-position: center, center;
+  background-size: cover, cover;
+  background-attachment: fixed;
   color: var(--text-primary);
   font-family: var(--font-sans);
   line-height: 1.65;
@@ -431,13 +435,21 @@ ul
   transform: translateY(-2px);
 }
 
-/* IDE Code Window Card */
-.code-window {
+/* Profile Photo Frame */
+.profile-photo-frame {
   background: #080d1d;
   border: 1px solid var(--border-strong);
   border-radius: 12px;
   overflow: hidden;
   box-shadow: 0 24px 60px rgba(0, 0, 0, 0.6), var(--shadow-glow);
+}
+
+.profile-picture {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: center 24%;
 }
 
 .window-header {
