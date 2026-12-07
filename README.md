@@ -1,41 +1,29 @@
-# Samukelo Nkosi — Personal Developer Portfolio
+# Samukelo Nkosi
 
-A responsive, accessible personal developer portfolio built with **HTML5**, **CSS3**, and **vanilla JavaScript** for **Samukelo Nkosi**, a second-year **Diploma in ICT (Application Development)** student at the **University of Mpumalanga (UMP)** in South Africa.
+<p align="center">
+  <strong>Student Application Developer | Aspiring Applications Developer</strong><br>
+  Diploma in ICT (Application Development), University of Mpumalanga
+</p>
 
-**Role of Interest:** Aspiring Applications Developer
+<p align="center">
+  <a href="https://samukelo-nkosi.github.io/">Visit Portfolio</a> |
+  <a href="#about">About</a> |
+  <a href="#features">Features</a>
+</p>
 
-## Overview
+<p align="center">
+  <img src="./assets/main-coverpic.jpeg" alt="Samukelo Nkosi at a student hackathon" width="48%">
+  <img src="./assets/2nd-cover.jpeg" alt="Samukelo Nkosi portrait" width="48%">
+</p>
 
-This portfolio showcases my academic foundation, technical stack, mentoring experience, and software development projects across desktop, web, and relational database systems. It features a dark navy interface with blue-purple gradients, electric cyan accents, monospace typography, scroll-reveal animations, and technical/local SEO metadata.
+## About
 
-## Sections Included
+I am a second-year Diploma in ICT (Application Development) student at the University of Mpumalanga in South Africa. This portfolio introduces my background, technical skills, experience, and software projects across web, desktop, and database development.
 
-- **Home:** Introduction, target role highlight (`Aspiring Applications Developer`), social links, and an IDE-styled `DeveloperProfile.java` card.
-- **About:** Background as an ICT (Application Development) student at UMP with a focus on Object-Oriented Programming (OOP), Model-View-Controller (MVC), and continuous cloud learning.
-- **Skills:**
-  - **Languages & Databases:** Java, Python, PHP, C++, HTML5, CSS3, JavaScript, MySQL, SQLite
-  - **Frameworks & UI:** JavaFX, FXML, Scene Builder
-  - **Databases & Persistence:** MySQL, SQLite, RDBMS
-  - **Architecture:** OOP, MVC Design Pattern, Session & Auth Management
-  - **DevOps & Cloud:** Git & GitHub, Google Skills (Currently Enrolled), Google Professional Cloud Developer (Currently Learning)
-- **Experience & Education:**
-  - Diploma in ICT in Application Development — University of Mpumalanga (UMP)
-  - FNB App Academy — Participant / App Development Programme
-  - MAISH Hackathon Mentor — Technical Mentor & Scrum Master
-- **Portfolio (Filterable by Status):**
-  - **PHP Registration System** _(Completed)_ — Server-side registration and authentication with PHP and MySQL.
-  - **University Login Dashboard** _(Completed)_ — Desktop authentication app built with Java, JavaFX, Scene Builder, and MVC.
-  - **Lathebe Skills Development** _(In Progress)_ — Web platform for community skills programmes and learner inquiries.
-  - **SoftIQ** _(System Concept)_ — Java GUI / Tertiary Quiz Application concept and architecture prototype.
-- **Contact:** Direct email, GitHub, LinkedIn, regional availability (Mpumalanga & Gauteng, South Africa), and a validated contact form.
+## Features
 
-## Project Structure
-
-```text
-├── index.html      # Semantic HTML5 markup, Open Graph tags, and Schema.org JSON-LD
-├── style.css       # Custom CSS3 variables, responsive grid layouts, and animations
-├── script.js       # Mobile navigation, active scroll tracking, project filters, and form validation
-├── robots.txt      # Search engine crawler directives
-├── sitemap.xml     # XML sitemap for search engine indexing
-└── README.md       # Repository documentation
-```
+- Responsive portfolio with sections for home, about, skills, experience, projects, and contact.
+- Project gallery with filters for project status.
+- Overview of my experience, education, and development toolkit, including Java, JavaFX, Python, PHP, MySQL, and SQLite.
+- Contact links and a validated contact form.
+- Built with HTML, CSS, and vanilla JavaScript.
