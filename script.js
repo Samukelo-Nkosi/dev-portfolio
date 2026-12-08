@@ -4,6 +4,33 @@
  */
 
 document.addEventListener('DOMContentLoaded', () => {
+  const themeToggle = document.getElementById('theme-toggle');
+  const themeRoot = document.documentElement;
+
+  const updateThemeToggle = () => {
+    if (!themeToggle) return;
+    const isLight = themeRoot.dataset.theme === 'light';
+    const label = isLight ? 'Switch to dark theme' : 'Switch to light contrast theme';
+    themeToggle.setAttribute('aria-label', label);
+    themeToggle.setAttribute('title', label);
+    themeToggle.setAttribute('aria-pressed', String(isLight));
+  };
+
+  updateThemeToggle();
+  themeToggle?.addEventListener('click', () => {
+    const nextTheme = themeRoot.dataset.theme === 'light' ? 'dark' : 'light';
+    if (nextTheme === 'light') {
+      themeRoot.dataset.theme = 'light';
+    } else {
+      delete themeRoot.dataset.theme;
+    }
+
+    try {
+      localStorage.setItem('portfolio-theme', nextTheme);
+    } catch {}
+    updateThemeToggle();
+  });
+
   // 1. Dynamic Footer Year
   const yearEl = document.getElementById('year');
   if (yearEl) {
