@@ -43,12 +43,13 @@ document.addEventListener('DOMContentLoaded', () => {
       const sectionId = section.getAttribute('id');
 
       if (scrollY >= sectionTop && scrollY < sectionTop + sectionHeight) {
+        const sectionLink = [...navLinks].find((link) => link.getAttribute('href') === `#${sectionId}`);
+        if (!sectionLink) return;
+
         navLinks.forEach((link) => {
           link.classList.remove('active');
-          if (link.getAttribute('href') === `#${sectionId}`) {
-            link.classList.add('active');
-          }
         });
+        sectionLink.classList.add('active');
       }
     });
   };

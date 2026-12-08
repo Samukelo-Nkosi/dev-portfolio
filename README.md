@@ -22,8 +22,8 @@ I am a second-year Diploma in ICT (Application Development) student at the Unive
 
 ## Features
 
-- Responsive portfolio with sections for home, about, skills, experience, projects, and contact.
-- Project gallery with filters for project status.
-- Overview of my experience, education, and development toolkit, including Java, JavaFX, Python, PHP, MySQL, and SQLite.
-- Contact links and a validated contact form.
+- **Home:** Introduction, about, technical skills, and contact form.
+- **Projects:** Dedicated gallery of web, desktop, and concept projects.
+- **Education:** Diploma background, development learning, and hackathon mentorship.
+- Responsive glassmorphism styling, built with HTML, CSS, and vanilla JavaScript.
 - Built with HTML, CSS, and vanilla JavaScript.
