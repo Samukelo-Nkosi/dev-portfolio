@@ -4,36 +4,36 @@
 
 :root {
   /* Core Backgrounds */
-  --bg-primary: #060913;
-  --bg-secondary: #0b1021;
-  --bg-card: rgba(9, 19, 38, 0.38);
-  --bg-card-hover: rgba(12, 27, 49, 0.56);
-  --glass-edge: rgba(226, 246, 255, 0.28);
+  --bg-primary: #090b0f;
+  --bg-secondary: #11151b;
+  --bg-card: rgba(24, 28, 34, 0.48);
+  --bg-card-hover: rgba(36, 41, 48, 0.64);
+  --glass-edge: rgba(226, 232, 240, 0.25);
   --glass-blur: 18px;
 
   /* Electric Blue & Purple Accents */
-  --accent-cyan: #00e5ff;
-  --accent-blue: #3b82f6;
-  --accent-purple: #7c3aed;
-  --gradient-primary: linear-gradient(135deg, #00e5ff 0%, #3b82f6 50%, #7c3aed 100%);
-  --gradient-glow: radial-gradient(circle at center, rgba(59, 130, 246, 0.25), rgba(124, 58, 237, 0.15), transparent 70%);
+  --accent-cyan: #d7dee7;
+  --accent-blue: #aeb9c7;
+  --accent-purple: #929eac;
+  --gradient-primary: linear-gradient(135deg, #edf1f5 0%, #aeb9c7 52%, #778391 100%);
+  --gradient-glow: radial-gradient(circle at center, rgba(194, 205, 218, 0.2), rgba(108, 121, 137, 0.12), transparent 70%);
 
   /* Typography */
   --text-primary: #f1f5f9;
-  --text-secondary: #94a3b8;
-  --text-muted: #64748b;
+  --text-secondary: #b0b8c2;
+  --text-muted: #818b98;
   --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
   --font-mono: 'JetBrains Mono', monospace;
 
   /* Borders & Shadows */
-  --border-subtle: rgba(56, 189, 248, 0.16);
-  --border-strong: rgba(0, 229, 255, 0.45);
-  --shadow-glow: 0 0 25px rgba(0, 229, 255, 0.15);
+  --border-subtle: rgba(190, 200, 212, 0.16);
+  --border-strong: rgba(220, 228, 237, 0.4);
+  --shadow-glow: 0 0 28px rgba(195, 207, 220, 0.12);
 
   /* Status Colors */
   --status-completed: #10b981;
-  --status-ongoing: #00e5ff;
-  --status-concept: #a855f7;
+  --status-ongoing: #bdc7d2;
+  --status-concept: #8995a3;
 
   /* Layout */
   --container-width: 1160px;
@@ -62,10 +62,10 @@ html
 body {
   background-color: var(--bg-primary);
   background-image:
-    linear-gradient(rgba(5, 9, 20, 0.52), rgba(5, 9, 20, 0.72)),
-    radial-gradient(ellipse at 16% 20%, rgba(0, 229, 255, 0.24), transparent 42%),
-    radial-gradient(ellipse at 84% 34%, rgba(59, 130, 246, 0.25), transparent 40%),
-    radial-gradient(ellipse at 70% 88%, rgba(20, 190, 151, 0.16), transparent 42%),
+    linear-gradient(rgba(7, 9, 12, 0.68), rgba(7, 9, 12, 0.78)),
+    radial-gradient(ellipse at 16% 20%, rgba(222, 230, 239, 0.17), transparent 42%),
+    radial-gradient(ellipse at 84% 34%, rgba(148, 163, 181, 0.18), transparent 40%),
+    radial-gradient(ellipse at 70% 88%, rgba(190, 199, 210, 0.11), transparent 42%),
     url("assets/2nd-cover.jpeg");
   background-position: center, center, center, center, center;
   background-size: cover, cover, cover, cover, cover;
@@ -143,8 +143,8 @@ ul
   position: fixed;
   inset: 0;
   background-image: 
-    linear-gradient(to right, rgba(59, 130, 246, 0.05) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(59, 130, 246, 0.05) 1px, transparent 1px);
+    linear-gradient(to right, rgba(203, 213, 225, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(203, 213, 225, 0.035) 1px, transparent 1px);
   background-size: 48px 48px;
   pointer-events: none;
   z-index: -2;
@@ -165,7 +165,7 @@ ul
   height: 480px;
   top: -120px;
   right: -100px;
-  background: rgba(37, 111, 255, 0.28);
+  background: rgba(177, 190, 207, 0.2);
 }
 
 .orb-2 
@@ -174,7 +174,7 @@ ul
   height: 420px;
   bottom: 10%;
   left: -120px;
-  background: rgba(0, 224, 196, 0.18);
+  background: rgba(215, 223, 232, 0.12);
 }
 
 /* ==========================================================================
@@ -187,9 +187,9 @@ ul
   left: 0;
   width: 100%;
   height: var(--header-height);
-  background: rgba(7, 15, 31, 0.48);
-  backdrop-filter: blur(var(--glass-blur)) saturate(145%);
-  -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(145%);
+  background: rgba(13, 16, 21, 0.62);
+  backdrop-filter: blur(var(--glass-blur)) saturate(115%);
+  -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(115%);
   border-bottom: 1px solid var(--glass-edge);
   z-index: 1000;
 }
@@ -353,7 +353,7 @@ ul
   display: inline-flex;
   align-items: center;
   gap: 0.65rem;
-  background: linear-gradient(105deg, rgba(0, 229, 255, 0.13), rgba(59, 130, 246, 0.16), rgba(20, 190, 151, 0.1));
+  background: linear-gradient(105deg, rgba(224, 231, 239, 0.1), rgba(154, 166, 181, 0.14), rgba(209, 216, 224, 0.08));
   border: 1px solid var(--glass-edge);
   padding: 0.5rem 1rem;
   border-radius: 999px;
@@ -446,13 +446,13 @@ ul
 
 .btn-primary {
   background: var(--gradient-primary);
-  color: #ffffff;
-  box-shadow: 0 8px 24px rgba(59, 130, 246, 0.3);
+  color: #11151a;
+  box-shadow: 0 8px 24px rgba(177, 190, 207, 0.18);
 }
 
 .btn-primary:hover {
   transform: translateY(-2px);
-  box-shadow: 0 12px 30px rgba(0, 229, 255, 0.35);
+  box-shadow: 0 12px 30px rgba(203, 213, 225, 0.24);
 }
 
 .btn-secondary {
@@ -526,11 +526,11 @@ ul
 
 /* Profile Photo Frame */
 .profile-photo-frame {
-  background: rgba(9, 19, 38, 0.3);
+  background: rgba(22, 26, 32, 0.36);
   border: 1px solid var(--glass-edge);
   border-radius: 12px;
   overflow: hidden;
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.15), 0 24px 60px rgba(0, 0, 0, 0.34), 0 0 42px rgba(0, 229, 255, 0.12);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.15), 0 24px 60px rgba(0, 0, 0, 0.34), 0 0 42px rgba(195, 207, 220, 0.1);
   backdrop-filter: blur(16px) saturate(130%);
   -webkit-backdrop-filter: blur(16px) saturate(130%);
 }
@@ -623,9 +623,9 @@ ul
 }
 
 .section-alt {
-  background: linear-gradient(105deg, rgba(0, 229, 255, 0.055), rgba(59, 130, 246, 0.08) 52%, rgba(20, 190, 151, 0.055));
-  border-top: 1px solid rgba(226, 246, 255, 0.12);
-  border-bottom: 1px solid rgba(226, 246, 255, 0.12);
+  background: linear-gradient(105deg, rgba(205, 214, 224, 0.035), rgba(144, 156, 171, 0.075) 52%, rgba(222, 228, 235, 0.035));
+  border-top: 1px solid rgba(226, 232, 240, 0.1);
+  border-bottom: 1px solid rgba(226, 232, 240, 0.1);
 }
 
 .section-header {
@@ -672,8 +672,8 @@ ul
 
 .glass-card:hover {
   background: var(--bg-card-hover);
-  border-color: rgba(226, 246, 255, 0.46);
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.13), 0 22px 48px rgba(0, 0, 0, 0.24), 0 0 28px rgba(0, 229, 255, 0.1);
+  border-color: rgba(226, 232, 240, 0.42);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.13), 0 22px 48px rgba(0, 0, 0, 0.24), 0 0 28px rgba(195, 207, 220, 0.08);
   transform: translateY(-3px);
 }
 
@@ -942,16 +942,16 @@ ul
 .status-completed .status-dot { background: var(--status-completed); }
 
 .status-ongoing {
-  background: rgba(0, 229, 255, 0.12);
-  color: #67e8f9;
-  border: 1px solid rgba(0, 229, 255, 0.35);
+  background: rgba(189, 199, 210, 0.13);
+  color: #d3dae2;
+  border: 1px solid rgba(189, 199, 210, 0.3);
 }
 .status-ongoing .status-dot { background: var(--status-ongoing); }
 
 .status-concept {
-  background: rgba(168, 85, 247, 0.14);
-  color: #d8b4fe;
-  border: 1px solid rgba(168, 85, 247, 0.35);
+  background: rgba(137, 149, 163, 0.15);
+  color: #c3cbd5;
+  border: 1px solid rgba(163, 174, 188, 0.28);
 }
 .status-concept .status-dot { background: var(--status-concept); }
 
@@ -993,7 +993,7 @@ ul
 
 .project-tech span 
 {
-  background: rgba(59, 130, 246, 0.1);
+  background: rgba(190, 200, 212, 0.09);
   padding: 0.25rem 0.6rem;
   border-radius: 4px;
 }
@@ -1014,7 +1014,7 @@ ul
   gap: 0.2rem;
   padding: 0.85rem 1.15rem;
   border-left: 3px solid var(--accent-cyan);
-  background: rgba(0, 229, 255, 0.06);
+  background: rgba(190, 200, 212, 0.07);
   margin-bottom: 1.25rem;
 }
 
@@ -1058,7 +1058,7 @@ ul
   align-items: center;
   justify-content: center;
   border-radius: 6px;
-  background: rgba(59, 130, 246, 0.16);
+  background: rgba(190, 200, 212, 0.12);
   color: var(--accent-cyan);
   font-weight: 700;
 }
@@ -1091,7 +1091,7 @@ ul
 .form-group input,
 .form-group textarea {
   width: 100%;
-  background: rgba(7, 15, 31, 0.48);
+  background: rgba(18, 22, 28, 0.58);
   border: 1px solid var(--glass-edge);
   border-radius: 8px;
   padding: 0.8rem 1rem;
@@ -1107,7 +1107,7 @@ ul
 .form-group textarea:focus {
   outline: none;
   border-color: var(--accent-cyan);
-  box-shadow: 0 0 0 3px rgba(0, 229, 255, 0.12);
+  box-shadow: 0 0 0 3px rgba(203, 213, 225, 0.12);
 }
 
 .form-feedback {
