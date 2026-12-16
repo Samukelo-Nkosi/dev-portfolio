@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://samukelo-nkosi.github.io/">Visit Portfolio</a> |
+  <a href="https://samukelo-nkosi.github.io/dev-portfolio/">Visit Portfolio</a> |
   <a href="#about">About</a> |
   <a href="#features">Features</a>
 </p>
